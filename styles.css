@@ -4,7 +4,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border: solid blue 5px;
+    /* border: solid blue 5px; */
 }
 
 .grid-container {
@@ -12,7 +12,7 @@
     aspect-ratio: 1 / 1;
     display: flex;
     flex-direction: column;
-    border: solid green 5px;
+    border: solid black 5px;
 }
 
 .grid-row {
@@ -23,4 +23,5 @@
     width: 50px;
     aspect-ratio: 1 / 1;
     border: solid black 1px;
+    background-color: white;
 }
